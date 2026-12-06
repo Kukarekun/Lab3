@@ -1,0 +1,24 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "phys_demo", "phys_demo.vcxproj", "{1CE0E2D9-F983-5114-9A57-07208CE503F8}"
+EndProject
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "phys_bench", "phys_bench.vcxproj", "{21395079-3697-5870-A60C-2FE8C3D72E13}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1CE0E2D9-F983-5114-9A57-07208CE503F8}.Debug|x64.ActiveCfg = Debug|x64
+		{1CE0E2D9-F983-5114-9A57-07208CE503F8}.Debug|x64.Build.0 = Debug|x64
+		{1CE0E2D9-F983-5114-9A57-07208CE503F8}.Release|x64.ActiveCfg = Release|x64
+		{1CE0E2D9-F983-5114-9A57-07208CE503F8}.Release|x64.Build.0 = Release|x64
+		{21395079-3697-5870-A60C-2FE8C3D72E13}.Debug|x64.ActiveCfg = Debug|x64
+		{21395079-3697-5870-A60C-2FE8C3D72E13}.Debug|x64.Build.0 = Debug|x64
+		{21395079-3697-5870-A60C-2FE8C3D72E13}.Release|x64.ActiveCfg = Release|x64
+		{21395079-3697-5870-A60C-2FE8C3D72E13}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal

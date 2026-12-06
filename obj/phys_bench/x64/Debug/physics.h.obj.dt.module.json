@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\Vimury\\Downloads\\Lab3_Kokoev\\Lab3\\obj\\phys_bench\\x64\\Debug\\physics.obj",
+            "outputs": [
+                "C:\\Users\\Vimury\\Downloads\\Lab3_Kokoev\\Lab3\\obj\\phys_bench\\x64\\Debug\\physics.h.obj.dt.module.json",
+                "C:\\Users\\Vimury\\Downloads\\Lab3_Kokoev\\Lab3\\obj\\phys_bench\\x64\\Debug\\physics.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
