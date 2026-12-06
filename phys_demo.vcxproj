@@ -1,51 +1,23 @@
 ﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <ItemGroup Label="ProjectConfigurations">
-    <ProjectConfiguration Include="Debug|x64">
-      <Configuration>Debug</Configuration>
-      <Platform>x64</Platform>
-    </ProjectConfiguration>
-    <ProjectConfiguration Include="Release|x64">
-      <Configuration>Release</Configuration>
-      <Platform>x64</Platform>
-    </ProjectConfiguration>
-  </ItemGroup>
-  <PropertyGroup Label="Globals">
-    <ProjectGuid>{1CE0E2D9-F983-5114-9A57-07208CE503F8}</ProjectGuid>
-    <Keyword>Win32Proj</Keyword>
-    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
-  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations"><ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+<ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration></ItemGroup>
+  <PropertyGroup Label="Globals"><ProjectGuid>{1CE0E2D9-F983-5114-9A57-07208CE503F8}</ProjectGuid><Keyword>Win32Proj</Keyword><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
-  <PropertyGroup Label="Configuration">
-    <ConfigurationType>Application</ConfigurationType>
-    <PlatformToolset>v145</PlatformToolset>
-    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
-    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
-  </PropertyGroup>
+  <PropertyGroup Label="Configuration"><ConfigurationType>Application</ConfigurationType><PlatformToolset>v143</PlatformToolset><UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries><UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries></PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <PropertyGroup>
     <OutDir>$(MSBuildProjectDirectory)\bin\$(Platform)\$(Configuration)\</OutDir>
     <IntDir>$(MSBuildProjectDirectory)\obj\$(ProjectName)\$(Platform)\$(Configuration)\</IntDir>
-    <DepsDir>$(MSBuildProjectDirectory)\deps</DepsDir>
-    <SdkDir>$(DepsDir)\SFML-2.6.1</SdkDir>
+    <DepsDir>$(MSBuildProjectDirectory)\deps</DepsDir><SdkDir>$(DepsDir)\SFML-2.6.1</SdkDir>
     <Suffix Condition="'$(Configuration)'=='Debug'">-d</Suffix>
   </PropertyGroup>
-  <ItemDefinitionGroup>
-    <ClCompile>
-      <LanguageStandard>stdcpp17</LanguageStandard>
-      <ExceptionHandling>Sync</ExceptionHandling>
-      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
-      <PreprocessorDefinitions>NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <Optimization Condition="'$(Configuration)'=='Release'">MaxSpeed</Optimization>
-      <RuntimeLibrary Condition="'$(Configuration)'=='Release'">MultiThreadedDLL</RuntimeLibrary>
-      <RuntimeLibrary Condition="'$(Configuration)'=='Debug'">MultiThreadedDebugDLL</RuntimeLibrary>
-      <AdditionalIncludeDirectories>$(SdkDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-    </ClCompile>
-    <Link>
-      <SubSystem>Console</SubSystem>
-      <AdditionalDependencies>sfml-graphics$(Suffix).lib;sfml-window$(Suffix).lib;sfml-system$(Suffix).lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(SdkDir)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
-    </Link>
-  </ItemDefinitionGroup>
+  <ItemDefinitionGroup><ClCompile>
+    <LanguageStandard>stdcpp17</LanguageStandard><ExceptionHandling>Sync</ExceptionHandling><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    <PreprocessorDefinitions>NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    <Optimization Condition="'$(Configuration)'=='Release'">MaxSpeed</Optimization>
+    <RuntimeLibrary Condition="'$(Configuration)'=='Release'">MultiThreadedDLL</RuntimeLibrary>
+    <RuntimeLibrary Condition="'$(Configuration)'=='Debug'">MultiThreadedDebugDLL</RuntimeLibrary><AdditionalIncludeDirectories>$(SdkDir)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+  </ClCompile><Link><SubSystem>Console</SubSystem><AdditionalDependencies>sfml-graphics$(Suffix).lib;sfml-window$(Suffix).lib;sfml-system$(Suffix).lib;%(AdditionalDependencies)</AdditionalDependencies><AdditionalLibraryDirectories>$(SdkDir)\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories></Link></ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="physics.h" />
     <ClCompile Include="physics.cpp" />
@@ -60,9 +32,7 @@
     <Error Condition="!Exists('$(SdkDir)\include\SFML\Graphics.hpp')" Text="Extract the official SFML 2.6.1 VC17 x64 SDK into $(SdkDir)." />
   </Target>
   <Target Name="CopySFML" AfterTargets="Build">
-    <ItemGroup>
-      <RuntimeDll Include="$(SdkDir)\bin\sfml-graphics$(Suffix)-2.dll;$(SdkDir)\bin\sfml-window$(Suffix)-2.dll;$(SdkDir)\bin\sfml-system$(Suffix)-2.dll" />
-    </ItemGroup>
+    <ItemGroup><RuntimeDll Include="$(SdkDir)\bin\sfml-graphics$(Suffix)-2.dll;$(SdkDir)\bin\sfml-window$(Suffix)-2.dll;$(SdkDir)\bin\sfml-system$(Suffix)-2.dll" /></ItemGroup>
     <Copy SourceFiles="@(RuntimeDll)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
   </Target>
 </Project>
